@@ -10,6 +10,7 @@ AI-generated solutions, one folder per language (same layout as the repo root).
 | 4 | Bad Romance | badromance |
 | 5 | Patient Zero | patientzero |
 | 6 | Chef in Ancient Egypt (driest path) | nileflood |
+| 7 | Paper Rings | paperrings |
 
-Languages: `C/`, `C++/`, `Java/`, `Python/` (all six problems in each).
+Languages: `C/`, `C++/`, `Java/`, `Python/` (all seven problems in each).
 Java classes are named `Solution`, matching the existing repo files.
